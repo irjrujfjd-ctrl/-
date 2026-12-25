@@ -1,0 +1,11 @@
+STYLE HUB project structure
+
+index.html       Home page
+men.html         Men's collection
+women.html       Women's collection
+product.html     Product details and add-to-bag interaction
+cart.html        Shopping bag, remove items and subtotal
+contact.html     Contact form with JavaScript validation
+css/style.css    Responsive design and layout
+js/main.js       Product data and JavaScript interactions
+README.md        Setup, features and GitHub Pages publishing guide
